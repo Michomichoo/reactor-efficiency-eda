@@ -22,9 +22,9 @@
 
 
 ## Quartile Distribution
-![Boxplot](boxplot.png)
+![Boxplot](images/boxplot.png)
 ## Mean efficiency in each reactor
-![Mean_efficiency](mean_efficiency.png)
+![Mean_efficiency](images/mean_efficiency.png)
 ## Acordding to the charts, the following questions were answered:
 ### Is each reactor performing well based on the calculated results?
 - No, according to the Quartile Distribution Graphic: 
@@ -52,7 +52,7 @@
 
 ### How probable is every efficiency in all the reactors measured? 
 ## Pmf (Probability mass function)
-![Pmf](pmf_graphic.png)
+![Pmf](images/pmf_graphic.png)
 - The most probable effiencies are "0.45" and "0.5", the process in reactors has a low probability of having values above "0.6"
 
 ### What is the mean efficiency of each reactor per run?
@@ -64,15 +64,15 @@
 
 ### What is the behavior of efficiency related to pressure?
 
-![Pressure](pressure_vs_efficiency.png)
+![Pressure](images/pressure_vs_efficiency.png)
 - The higher the pressure the higher the efficiency in all the plant
 
 ### What is the behavior of efficiency related to temperature?
-![Temperature](temperature_vs_efficiency.png)
+![Temperature](images/temperature_vs_efficiency.png)
 - In general, the higher the temperature, the higher the efficiency, although a few data points deviate from this trend.
 
 ### What is the global behavior in plant with all reactors?
-![Main_Boxplot](Boxxplot.png)
+![Main_Boxplot](images/Boxxplot.png)
 - Accordind to the graphic,Reactors together had efficiencies from 0.4-0.7 with some anormal above 0.87, the most of data is contained in a range of 0.45-0.6
 
 # Summary 
