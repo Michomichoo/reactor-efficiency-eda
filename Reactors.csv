@@ -1,0 +1,26 @@
+reactor,run,efficiency,temperature [ºF],pressure [bar],inflow [kmol/h],outflow[kmol/h]
+Reactor_1,run1,0.5,80,2,251,125.5
+Reactor_1,run2,0.5,70,3,128,64.0
+Reactor_1,run3,0.88,89,3,150,132.0
+Reactor_1,run4,0.6,88,1,185,111.0
+Reactor_1,run5,0.6,87,1,151,90.6
+Reactor_2,run1,0.7,83,2,210,147.0
+Reactor_2,run2,0.4,70,1,273,109.2
+Reactor_2,run3,0.88,87,3,208,183.04
+Reactor_2,run4,0.6,76,3,190,114.0
+Reactor_2,run5,0.5,72,3,160,80.0
+Reactor_3,run1,0.45,79,1,296,133.20000000000002
+Reactor_3,run2,0.45,78,1,181,81.45
+Reactor_3,run3,0.5,74,3,200,100.0
+Reactor_3,run4,0.4,70,1,250,100.0
+Reactor_3,run5,0.4,75,1,200,80.0
+Reactor_4,run1,0.45,72,2,297,133.65
+Reactor_4,run2,0.88,90,3,118,103.84
+Reactor_4,run3,0.6,76,3,208,124.8
+Reactor_4,run4,0.5,75,3,245,122.5
+Reactor_4,run5,0.45,76,1,294,132.3
+Reactor_5,run1,0.5,80,2,158,79.0
+Reactor_5,run2,0.45,78,1,225,101.25
+Reactor_5,run3,0.7,86,2,172,120.39999999999999
+Reactor_5,run4,0.7,86,2,284,198.79999999999998
+Reactor_5,run5,0.45,70,2,244,109.8
